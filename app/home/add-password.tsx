@@ -1,9 +1,9 @@
 import { Text, View } from "react-native";
 
-export default function Home(){
+export default function AddPassword(){
     return (
         <View>
-            <Text>Home</Text>
+            <Text>Add password</Text>
         </View>
-    );
+    )
 }

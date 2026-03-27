@@ -13,7 +13,7 @@ export default function Login() {
     const result = await LocalAuthentication.authenticateAsync({
       promptMessage: "Log in using biometric data",
     });
-    if (result.success) router.replace("/home");
+    if (result.success) router.replace("/home/passwords");
   };
 
   return (
