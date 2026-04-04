@@ -40,7 +40,14 @@ const TabsParams: TabParam[] = [
 
 export default function HomeTabLayout() {
   return (
-    <Tabs screenOptions={{ tabBarActiveTintColor: "#1E90FF" }}>
+    <Tabs screenOptions={{ 
+        headerShown: false,
+        tabBarActiveTintColor: "#1E90FF",
+        tabBarStyle: { backgroundColor: "#1e2022"},
+        sceneStyle: { backgroundColor: "#121212" },
+        headerTitleStyle: { color: "white" },
+        headerStyle: { backgroundColor: "#1e2022" }
+      }}>
       {TabsParams.map((tab) => (
         <Tabs.Screen
           key={tab.name}
